@@ -1,0 +1,7 @@
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.env
+data/my_*
+**/data/my_*
+**/data/googleplaystore_clean.csv
